@@ -39,7 +39,7 @@ function ProfileCard() {
     <>
       {profile.map((profile) => (
         <div className="profile-cards">
-        <img src="selfie-simple.jpg" alt="It is me" />
+        <img src={profile.image} alt="It is me" />
         <p>{profile.name}</p>
         <p>{profile.job}</p>
         <p>{profile.bio}</p>
