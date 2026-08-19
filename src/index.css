@@ -7,7 +7,23 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+h1 {
+  justify-self: center;
+}
+
+.profile-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  border: 1px solid black;
+  border-radius: 8px;
+  margin: 1rem;
+  height: 20vh;
+  align-items: center;
+}
+
+.profile-cards img {
+  height: 100px;
+  border: 2px solid black;
+  border-radius: 8px;
+  margin-left: 1rem;
 }
