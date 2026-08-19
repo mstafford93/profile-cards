@@ -1,25 +1,51 @@
-import logo from './logo.svg';
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <h1>Profile Cards Project</h1>
+      <ProfileCard />
     </div>
   );
+}
+
+function ProfileCard() {
+  const profile = [{
+    id: 0,
+    image: "",
+    name: "Matthew Stafford - 27",
+    job: "Self-Employed",
+    bio: "English Teacher in Russia"
+  },
+  {
+    id: 1,
+    image: "",
+    name: "Matthew Stafford - 30",
+    job: "Learning Support Assistant",
+    bio: "Working in a SEN School in England"
+  },
+  {
+    id: 2,
+    image: "",
+    name: "Matthew Stafford - 33",
+    job: "Future Front-End Developer",
+    bio: "Working hard to achieve my dream"
+  }];
+  
+
+
+  return (
+    <>
+      {profile.map((profile) => (
+        <div>
+        <p>{profile.name}</p>
+        <p>{profile.job}</p>
+        <p>{profile.bio}</p>
+        </div>
+      ))}
+    </>
+  )
+
 }
 
 export default App;
